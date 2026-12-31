@@ -502,3 +502,4 @@ ins.adsbygoogle {
 
 /* phone header fits the screen */
 @media (max-width:520px){.site-header .btn{padding:9px 10px;font-size:.78rem}.site-header .brand{gap:8px;font-size:1.05rem}.site-header .container{gap:8px}html,body{overflow-x:clip}}
+@media (max-width:520px){.header-actions{gap:6px}.header-actions .btn{padding:9px 8px}.header-inner{padding-left:16px;padding-right:16px}}
