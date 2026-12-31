@@ -87,8 +87,8 @@
 "date": "2026-11-22T16:37:30+00:00",
 "img": "/wp-content/uploads/2026/11/IMG_0210.jpeg",
 "cat": [
-"car-reviews",
-"Car Reviews"
+"travel-hotels",
+"Travel & Hotels"
 ],
 "cats": [
 "car-reviews",
@@ -106,7 +106,7 @@
 "title": "Introducing StayOdds. Compare 300 Luxury Resorts Without the Hype",
 "excerpt": "New Luxury Hotel Tool StayOdds. Tired of guessing whether a $1,000+/night resort is genuinely unforgettable or just great marketing? We built StayOdds. to compare 300 of the world’s best luxury hotels side-by-side — using real guest scores, official awards, curated video reviews, and zero made-up numbers. Explore StayOdds. →Open 300-Hotel World Map 300Luxury Resorts 49Countries …",
 "date": "2026-11-22T13:12:56+00:00",
-"img": "/wp-content/uploads/2026/11/stayodds_screenshot_h2h.jpg",
+"img": "/wp-content/uploads/2026/11/stayodds-app-featured.jpg",
 "cat": [
 "news",
 "News"
@@ -179,12 +179,11 @@
 "cars-tech",
 "fiat",
 "hybrids-performance",
-"travel-hotels",
 "youtube"
 ],
 "read": 2,
 "yt": "8vET2_5LjwE",
-"travel": true
+"travel": false
 },
 {
 "url": "/inside-the-cupra-raval-a-deep-dive-into-its-next-gen-digital-cockpit/",
@@ -248,12 +247,11 @@
 "electric-cars",
 "infotainment-guides",
 "mg",
-"travel-hotels",
 "youtube"
 ],
 "read": 2,
 "yt": "dyEtdta1QLE",
-"travel": true
+"travel": false
 },
 {
 "url": "/xpeng-l03-italian-supercar-flair-meets-2250-tops-of-ai/",
@@ -270,13 +268,12 @@
 "cars-tech",
 "electric-cars",
 "infotainment-guides",
-"travel-hotels",
 "xpeng",
 "youtube"
 ],
 "read": 2,
 "yt": "C5hwpeJeEWg",
-"travel": true
+"travel": false
 },
 {
 "url": "/taaktana-labuan-bajo-redefining-tropical-luxury/",
@@ -578,7 +575,7 @@
 "title": "2024 VW ID.4 is the Best Value Electric SUV | 8K",
 "excerpt": "The 2024 VW ID.4 is the midpoint in the ID lineup at VW offering great value and performance with practicality. Find out why in this video!",
 "date": "2023-08-05T12:36:23+00:00",
-"img": "",
+"img": "/wp-content/uploads/2023/08/-VDFpIO1a94.jpg",
 "cat": [
 "electric-cars",
 "Electric Cars"
@@ -3330,7 +3327,7 @@
 "title": "Video – Top Features of iOS 14",
 "excerpt": "We look into the iOS 14 beta on iPhone and explain the new features and demonstrate how they work. Don’t forget to subscribe, like and comment! What do you think of iOS 14?",
 "date": "2020-06-24T10:21:09+00:00",
-"img": "",
+"img": "/wp-content/uploads/2020/06/82mFmhL-e8c.jpg",
 "cat": [
 "news",
 "News"
